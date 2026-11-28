@@ -12,7 +12,7 @@ program can put another in its place.
 | Windows | `ProcessPrng` on Windows 10 and later, `RtlGenRandom` before, looked up at run time so no library is linked |
 
 ```goose
-import entropy from "SorinS/entropygoose@v0.9.4";
+import entropy from "SorinS/entropygoose@v0.9.5";
 
 fn main() {
     var key: u8[32] = [0; 32];
@@ -46,8 +46,8 @@ from, and any package of that name whose functions match the ones called
 takes this one's place:
 
 ```goose
-import tls from "SorinS/tlsgoose@v0.9.4";
-import entropy from "../fixed_entropy";   // instead of "SorinS/entropygoose@v0.9.4"
+import tls from "SorinS/tlsgoose@v0.9.5";
+import entropy from "../fixed_entropy";   // instead of "SorinS/entropygoose@v0.9.5"
 ```
 
 ```goose
